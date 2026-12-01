@@ -89,15 +89,13 @@
 **Infra & Tools**  
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 
-## 🏆 수상 · 자격
+## 🏆 수상
 
 | 수상일 | 내용 | 프로젝트 |
 | :--- | :--- | :--- |
 | 2026.11.13 | 동양미래대학교 2026학년도 스마트ICT프로젝트(졸업작품) 경진대회 **장려상** | 얼마고? (HowMuch) |
 | 2026.06.29 | AI 활용 태일씨앤티 홈페이지 리뉴얼 개발 경진대회 **장려상** | TL_Renewal |
 | 2025.12.19 | 2025 DMU 주문식 교육 스마트앱 프로젝트 경진대회 **장려상** | WakeUp! |
-
-**자격** — 컴퓨터응용선반기능사 (2020.12, 한국산업인력공단)
 
 ## 📬 Contact
 
